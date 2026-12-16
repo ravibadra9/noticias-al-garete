@@ -1,6 +1,6 @@
 # Al Garete: instructions for Claude / agents
 
-Daily Spanish YouTube news channel for Puerto Rico. Read `docs/workflow.md` first, then `docs/script-style.md` before writing any script and `docs/visual-style.md` before editing.
+Daily Spanish YouTube news channel for Puerto Rico. Read `docs/history.md` and `docs/workflow.md` first, then `docs/script-style.md` before writing any script and `docs/visual-style.md` before editing.
 
 - Talk to the owner in Hinglish. They want research, script, voice and edit done for them; they review and upload.
 - Today's news: `python news-collector/collect.py` -> `news-collector/output/<date>/news.md`.
